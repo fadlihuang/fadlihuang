@@ -1,13 +1,26 @@
 <div align="center">
 
-# Tubagus Nurfiqih Fadli (Fiqih)
-**Software Engineer • Web Developer • Industrial Automation**
+  <!-- Header Wave SVG -->
+  <img src="https://vercel.app" width="100%" alt="Header Banner" />
 
-Building reliable software solutions through clean code, practical engineering, and continuous learning.
+  <!-- Typing Animation -->
+  <img src="https://demolab.com" alt="Typing SVG" />
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com)
-[![Email](https://shields.io)](mailto:tbnff13w@gmail.com)
+  <br/>
+
+  <!-- Social & Contact Badges -->
+  <p>
+    <a href="//www.linkedin.com/in/tubagus-nurfiqih-fadli/" target="_blank">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+    <a href="//github.com/fadlihuang" target="_blank">
+      <img src="https://shields.io" alt="GitHub" />
+    </a>
+    <a href="mailto:tbnff13w@gmail.com">
+      <img src="https://shields.io" alt="Email" />
+    </a>
+    <img src="https://komarev.com" alt="Profile Views" />
+  </p>
 
 </div>
 
